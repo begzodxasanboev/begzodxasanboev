@@ -7,6 +7,7 @@
   <a href="https://rootway.uz"><img src="https://img.shields.io/badge/RootWay-1B1258?style=flat-square&logoColor=C9C0FF" alt="RootWay"></a>
   <a href="https://www.linkedin.com/in/begzodbekxasanboyev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://x.com/beegieX"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://www.instagram.com/xasanboyevbeegie/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
 </div>
